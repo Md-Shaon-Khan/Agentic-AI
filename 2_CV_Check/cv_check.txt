@@ -1,0 +1,60 @@
+MD. SHAON KHAN
++880 1633-040670 | shaon.iit52@gmail.com | LinkedIn | GitHub | Portfolio | Blog
+PROFESSIONAL SUMMARY
+Third-year Information and Communication Technology undergraduate focused on AI/ML, deep learning, and 
+research-oriented software development. Built end-to-end AI applications in healthcare and agriculture, from 
+model development to deployment. Seeking AI/ML or Software Engineering internship opportunities.
+EDUCATION
+Institute of Information Technology (IIT), Jahangirnagar University
+2022 – Present
+B.Sc. in Information and Communication Technology  |  CGPA: 3.82/4.00 (Up to 4th semester)
+Jahangirnagar University School and College
+HSC (Science)  |  GPA: 5.00/5.00
+SSC (Science)  |  GPA: 5.00/5.00
+2022
+2020
+TECHNICAL SKILLS
+AI / Data Science Machine Learning, Deep Learning, Computer Vision, LLMs, ECG Signal Processing
+Languages
+C, C++, Java, Python, JavaScript, HTML5, CSS3
+Libraries
+LLM / GenAI
+Backend
+Database
+Tools
+Deployment
+TensorFlow, Keras, PyTorch, Scikit-learn, NumPy, Pandas, Matplotlib, Seaborn, 
+MLflow
+LangChain, Hugging Face, RAG
+FastAPI, Django, Node.js
+MySQL, PostgreSQL, MongoDB
+Git, GitHub, Docker, PyTest, CI/CD, DagsHub, Bootstrap, Jupyter, Streamlit, Arduino
+VPS Server, Render, Vercel, Netlify
+RESEARCH & PROJECT EXPERIENCE
+HealthBridge — IoT-Based Healthcare & Cardiac Prediction Platform
+Website — GitHub
+• Developed an end-to-end healthcare platform integrating IoT-based ECG acquisition, biomedical signal 
+processing, and deep learning-based cardiac classification.
+• Implemented ResNet1D-based ECG classification and supporting ML models using MIT-BIH, PTB-XL, 
+and CPSC 2018 datasets.
+• Integrated patient-doctor dashboards, a medical chatbot, and cloud deployment.
+Farmer’s Friend (Paddy Check) — Paddy Leaf Disease Detection
+Research Assistant
+GitHub
+Supervisor: Dr. Risala Tasin Khan
+• Contributed to the development of a deep learning-based paddy leaf disease detection system.
+• Developed a multi-stage pipeline: MobileNetV3-Small as a paddy gatekeeper and an ensemble of 
+ConvNeXt-Tiny, EfficientNet-B3, and ResNet-50 for 8-class classification.
+• Implemented Grad-CAM-based disease localization, visual similarity search, and prediction feedback 
+logging.
+IIT Academic Website — Academic Management Portal
+• Developed a batch-wise academic portal for IIT, Jahangirnagar University, featuring project 
+management, supervisor information, academic resources, and searchable archives.
+ACHIEVEMENTS & COMPETITIVE PROGRAMMING
+GitHub
+• Solved 450+ problems across Codeforces and LeetCode; peak Codeforces rating: 1182.
+CERTIFICATIONS & TRAINING
+• AI/ML Engineering – Phitron (Ongoing)
+• Intro to Machine Learning and Intermediate Machine Learning – Kaggle Learn
+• PostgreSQL Professional Certification – Simplilearn
+• Python (Basic) – HackerRank
